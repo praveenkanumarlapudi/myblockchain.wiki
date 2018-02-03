@@ -1,0 +1,1 @@
+* Block chain is a immutable digital ledger where all transactions are stored chronologically and secured via cryptographic way. 
