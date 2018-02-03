@@ -9,7 +9,7 @@ In other words, Block chain is a **Data base** that stores information about tra
 
 
 
-                          [[/images/CElgAzJW0AAOETo.png]]
+[[/images/CElgAzJW0AAOETo.png]]
 
 
 
