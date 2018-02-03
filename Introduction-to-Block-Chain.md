@@ -7,3 +7,10 @@ In other words, Block chain is a **Data base** that stores information about tra
 
 
 
+
+
+![](/images)
+
+
+
+
