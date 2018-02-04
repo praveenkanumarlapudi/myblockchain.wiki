@@ -3,6 +3,10 @@ What is Block Chain --> In simple terminology, Block chain is a immutable digita
 In other words, Block chain is a **Data base** that stores information about transactions and stores a copy of all transactions separately in a **Network** of computers also called **Consensus**. Since it is stored in Multiple computers there is no single point failure and not a single computer will have the authority to manipulate transactions. these computers collectively decide what is a legit transaction and what is not and which transaction/block goes into chain this way it is **Decentralized** and not a single authority has the access to manipulate it.
 
 ## Difference Between centralized Distributed and Decentralized Systems:
+Computers in both Distributed and Decentralized networks are spread across the globe, the difference comes in authority. 
+**Decentralized networks** don't have a centralized authority to make changes to the system or to the block chain hence there is no single point failure and it is not possible to manipulate transactions those are sitting in the system. In this case for Bitcoin(or almost most of the cryptocurrencies) global network of decentralized computers will decide what is true and what is not. 
+
+In case of Distributed Network there is a central authority, let us consider the example of  
 
 
 
