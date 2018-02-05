@@ -6,7 +6,7 @@ In other words, Block chain is a **Data base** that stores information about tra
 Computers in both Distributed and Decentralized networks are spread across the globe, the difference comes in authority. 
 **Decentralized networks** don't have a centralized authority to make changes to the system or to the block chain hence there is no single point failure and it is not possible to manipulate transactions those are sitting in the system. In this case for Bitcoin(or almost most of the cryptocurrencies) global network of decentralized computers will decide what is true and what is not. 
 
-In case of Distributed Network there is a central authority, let us consider the example of  
+In case of Distributed Network there is a central authority, let us consider the example of Amazon, it has the network distributed all over globe but there is a centralized authority to to decide what to store in those computers, what each computer does, how each computer behaves, handling upgrades, modifications to the existing data in each computer    
 
 
 
@@ -16,5 +16,11 @@ In case of Distributed Network there is a central authority, let us consider the
 [[/images/CElgAzJW0AAOETo.png]]
 
 
+### Advantages and Disadvantages:
+* Decentralized Systems are trust less and secure at the same time it is inefficient and hard to manage, for example if you want to update the system it is possible only by hard forks which are difficult to manage compared to updating a server sitting in a centralized architecture. 
+
+* For Distributed Systems there is trust involved, security and reliability flaws. 
+
+when dealing with digital assets or currency Security plays a important role. Decentralized systems has more hashing power that secures the network. In distributed systems we don't have that paradigm we only have authentication and access controls 
 
 
