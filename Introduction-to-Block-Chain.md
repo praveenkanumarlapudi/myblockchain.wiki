@@ -32,3 +32,4 @@ It is very important to understand what blockchain is good at and what it is not
 * one example, Say if IRS has a block chain which keeps track of all transactions of individuals in United states there is no possibility of Tax evasion since IRS already has all transactions in their system to track down it instead of validating all the bills copies they receive.  
 
 * If you are contributing to a Foreign NGO and you wanted track money that you donated is utilized in a proper way or not. 
+So, Digital Providence is very important property that block chain posses for developing a **Transparent Application** 
