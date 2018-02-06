@@ -2,7 +2,7 @@ What is Block Chain --> In simple terminology, Block chain is a immutable digita
  
 In other words, Block chain is a **Data base** that stores information about transactions and stores a copy of all transactions separately in a **Network** of computers also called **Consensus**. Since it is stored in Multiple computers there is no single point failure and not a single computer will have the authority to manipulate transactions. these computers collectively decide what is a legit transaction and what is not and which transaction/block goes into chain this way it is **Decentralized** and not a single authority has the access to manipulate it.
 
-## Difference Between centralized Distributed and Decentralized Systems:
+## Difference Between Distributed and Decentralized Systems:
 Computers in both Distributed and Decentralized networks are spread across the globe, the difference comes in authority. 
 **Decentralized networks** don't have a centralized authority to make changes to the system or to the block chain hence there is no single point failure and it is not possible to manipulate transactions those are sitting in the system. In this case for Bitcoin(or almost most of the cryptocurrencies) global network of decentralized computers will decide what is true and what is not. 
 
@@ -21,6 +21,8 @@ In case of Distributed Network there is a central authority, let us consider the
 
 * For Distributed Systems there is trust involved, security and reliability flaws. 
 
-when dealing with digital assets or currency Security plays a important role. Decentralized systems has more hashing power that secures the network. In distributed systems we don't have that paradigm we only have authentication and access controls 
+when dealing with digital assets or currency Security plays a important role. Decentralized systems has more hashing power that secures the network. In distributed systems we don't have that paradigm we only have authentication and access controls.
+
+It is very important to understand what blockchain is good at and what it is not good at before building any block chain application or before investing in any block chain idea. In order to understand this we can divide Block chain in to 5 properties, *PCSHF* *Providence,Consensus,Security and Immutability,High Availability,Finality*. 
 
 
