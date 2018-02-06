@@ -23,7 +23,7 @@ In case of Distributed Network there is a central authority, let us consider the
 
 when dealing with digital assets or currency Security plays a important role. Decentralized systems has more hashing power that secures the network. In distributed systems we don't have that paradigm we only have authentication and access controls.
 
-###Properties of a Blockchain
+### Properties of a Blockchain
 
 It is very important to understand what blockchain is good at and what it is not good at before building any block chain application or before investing in any block chain idea. In order to understand this we can divide Block chain in to 5 properties, **PCSHF** **Providence,Consensus,Security and Immutability,High Availability,Finality**. 
 
