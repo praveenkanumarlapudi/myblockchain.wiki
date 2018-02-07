@@ -34,3 +34,5 @@ It is very important to understand what blockchain is good at and what it is not
 * If you are contributing to a Foreign NGO and you wanted track money that you donated is utilized in a proper way or not. 
 
 So, Digital Providence is very important property that block chain posses for developing a **Transparent Applications** 
+
+**Consensus:** As we discussed earlier Blockchain is a Decentralized system. There is no Single authority to tell remaining system what to do. So, ** A network of computers in a Decentralized system coming to a general agreement on deciding legit transactions or some other agreements is called Consensus**.
