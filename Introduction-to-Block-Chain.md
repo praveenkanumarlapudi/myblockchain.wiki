@@ -1,4 +1,4 @@
-What is Block Chain --> In simple terminology, Block chain is a immutable digital ledger stored in a **decentralized** network of computers where all transactions are stored chronologically and secured via cryptographic way. 
+What is Block Chain --> In simple terminology, Block chain is a immutable Highly available digital ledger stored in a **decentralized** network of computers called nodes where all transactions are stored chronological order and secured via cryptographic way. 
  
 In other words, Block chain is a **Data base** that stores information about transactions and stores a copy of all transactions separately in a **Network** of computers also called **Consensus**. Since it is stored in Multiple computers there is no single point failure and not a single computer will have the authority to manipulate transactions. these computers collectively decide what is a legit transaction and what is not and which transaction/block goes into chain this way it is **Decentralized** and not a single authority has the access to manipulate it.
 
@@ -23,7 +23,7 @@ In case of Distributed Network there is a central authority, let us consider the
 
 when dealing with digital assets or currency Security plays a important role. Decentralized systems has more hashing power that secures the network. In distributed systems we don't have that paradigm we only have authentication and access controls.
 
-### Properties of a Blockchain
+### Properties(Advantages) of a Blockchain:
 
 It is very important to understand what blockchain is good at and what it is not good at before building any block chain application or before investing in any block chain idea. In order to understand this we can divide Block chain in to 5 properties, **PCSHF** **Providence,Consensus,Security and Immutability,High Availability,Finality**. 
 
@@ -40,4 +40,6 @@ So, Digital Providence is very important property that block chain posses for de
 **Security and Immutability:** In a centralized system security is provided by a the organization and controlled through access controls and authentication, There is truest involved in this paradigm, for example, Online banking for a bank is maintained by the bank itself and all you credentials are with bank here trust plays key role you are trusting bank that they secure your creds all your information is stored is a centralized system can be vulnerable for hacking attacks too.
   Blockchain brings a whole new paradigm in to security called **Trust less**. Don't trust any centralized system or authority just trust the mathematics and computation principals used to develop the blockchain. Security in blockchain is provided by **Hashing** previous block in a chain, any changes or tampers to the block results invalid Hash and makes the complete blockchain invalid that way the informartion stored the block is secured. i will explain more on this in later sections.
 
-**High Availability:**
+**High Availability:** Any website or the application that is built centralized infrastructure is prone to DDoS attacks and single point failure. so Centralized architecture basically limiting us from High Availability. Where as blockchain or decentralized applications are global it is not possible to shut down. thats why Bitcoin or any other crypto currencies that are built on blockchain are available 24*7. it makes perfect sense to maintain all critical and global infrastructure such as Air Traffic Control systems in a Decentralized highly available way. HA is one of the biggest strength of Blockchain. 
+
+**Finality:** It is one the important property that blockchain posses, Finality means once the transactions are written to Blockchain it stays there for ever it is not possible to reverse the transaction or to modify it. 
